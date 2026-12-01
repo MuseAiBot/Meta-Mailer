@@ -1,3 +1,5 @@
+![MuseAiBot header](docs/header.png)
+
 # Muse Marketing (Email)
 
 A local, documentation-first repository for everything related to Muse email operations: identity, routing, sending, privacy, approved marketing lists, newsletter production, safety rules, templates, forms, and project history.
