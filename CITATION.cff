@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Meta-Mailer, please cite it as below."
+type: software
+title: Meta-Mailer
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse Marketing (Email) A local, documentation-first repository for everything related to Muse email operations: identity, routing, sending, privacy, approved marketing lists, newsletter production, safety rules, templates, forms, and project history."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Meta-Mailer"
+url: "https://museaibot.github.io/Meta-Mailer/"
+license: MIT
+keywords:
+  - email
+  - marketing
+  - muse-ai
+  - newsletter
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents
