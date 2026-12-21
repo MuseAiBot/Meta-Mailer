@@ -2,7 +2,7 @@
 
 # Meta-Mailer
 
-![Meta-Mailer](assets/hero.svg)
+
 > Muse Marketing (Email) A local, documentation-first repository for everything related to Muse email operations: identity, routing, sending, privacy, approved marketing lists, newsletter production, safety rules, templates, forms, and project history.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
